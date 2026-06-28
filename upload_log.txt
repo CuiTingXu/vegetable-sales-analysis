@@ -1,0 +1,20 @@
+Initialized empty Git repository in F:/TRAE/Trae_international/projects_2026/01/1-5-4991017249299895748_50/.git/
+warning: in the working copy of '.ipynb_checkpoints/蔬菜数据分析作业-checkpoint.ipynb', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'upload_log.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '蔬菜数据分析作业.ipynb', LF will be replaced by CRLF the next time Git touches it
+[main (root-commit) e4016a4] Initial commit
+ 9 files changed, 1818 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .ipynb_checkpoints/蔬菜数据分析作业-checkpoint.ipynb
+ create mode 100644 README.md
+ create mode 100644 explore_data.py
+ create mode 100644 upload_log.txt
+ create mode 100644 蔬菜数据分析作业.ipynb
+ create mode 100644 附件1.xlsx
+ create mode 100644 附件2.xlsx
+ create mode 100644 附件3.xlsx
+To https://github.com/CuiTingXu/1-5-4991017249299895748_50.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+  OK: https://github.com/CuiTingXu/1-5-4991017249299895748_50 
+[19:11:25.76] Processing: 1-6-3167101849103273488_260_matlab_shuzhifenxi 
